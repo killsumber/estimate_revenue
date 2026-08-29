@@ -1,0 +1,13 @@
+category_id,category_name,is_fresh
+C01,Dairy,1
+C02,Bakery,1
+C03,Meat,1
+C04,Produce,1
+C05,Beverages,0
+C06,Snacks,0
+C07,Frozen,1
+C08,Household,0
+C09,PersonalCare,0
+C10,Alcohol,0
+C11,ReadyMeals,1
+C12,Baby,0
